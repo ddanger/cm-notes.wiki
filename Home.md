@@ -11,4 +11,4 @@ The law should apply to a person's education from cradle to grave except that ma
 Her first central idea is about personhood:
 > the child is a person with all the possibilities and powers included in personality [vol 1 pg 4](https://www.amblesideonline.org/CM/vol1complete.html#00iv)
 
-18 initial principles [vol 1 pg 5](https://www.amblesideonline.org/CM/vol1complete.html#00v)
+Her 18 initial principles are listed: [vol 1 pg 5](https://www.amblesideonline.org/CM/vol1complete.html#00v)
