@@ -19,6 +19,7 @@ Her 18 initial principles are listed: [vol 1 pg 5](https://www.amblesideonline.o
 
 She respects mothers as innately able to understand and teach their children. But still she feels there is value in attempting to frame a theory of education that will apply to all children. She does not think this will just come magically to anyone because:
 > we do not often receive as a gift that which we have the means of getting by our own efforts [vol 1 pg 10](https://www.amblesideonline.org/CM/vol1complete.html#00ix)
+
 Goal of Ages 6-9:
 - lay basis of liberal education
 - gain habit of reading for instruction
