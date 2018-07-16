@@ -27,6 +27,6 @@ Goal of Ages 6-9:
 - (not typical lectures)
 
 Purpose of this volume:
-- how habit impacts education
+- show how habit impacts education
 - why specific habits are assets
 - how to help form them
